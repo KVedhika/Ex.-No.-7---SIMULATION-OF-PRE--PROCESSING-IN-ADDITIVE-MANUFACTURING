@@ -45,8 +45,10 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="757" height="661" alt="Screenshot 2026-12-07 162800" src="https://github.com/user-attachments/assets/3ff77530-c7d4-407c-8a11-1d909e7c12b7" />
+
+### Name: K Vedhika
+### Register Number: 26017233
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
